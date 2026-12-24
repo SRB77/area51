@@ -1,0 +1,19 @@
+{
+  "name": "area51",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Peer-based DSA placement preparation platform built around curated sheets and shared daily tasks.",
+  "scripts": {
+    "validate:sheet": "node scripts/validate_sheet.js",
+    "validate:sheet:links": "node scripts/validate_sheet.js --check-links",
+    "seed:dry-run": "node scripts/seed_sheet.js --dry-run",
+    "seed:sheet": "node scripts/seed_sheet.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  }
+}
